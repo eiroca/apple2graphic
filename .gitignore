@@ -2,3 +2,4 @@
 *.bak
 *.lps
 **/Thumbs.db
+/src/Apple2Graphic

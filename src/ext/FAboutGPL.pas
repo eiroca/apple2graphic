@@ -29,9 +29,13 @@ uses
   SysUtils, Classes,  Forms, Controls, StdCtrls, Buttons;
 
 type
+
+  { TfmAboutGPL }
+
   TfmAboutGPL = class(TForm)
     BitBtn1: TBitBtn;
     Label1: TLabel;
+    procedure Label1Click(Sender: TObject);
   private
     { Private declarations }
   public
@@ -43,7 +47,7 @@ procedure AboutGPL(me: string);
 implementation
 
 {$IFDEF FPC}
-  {$R *.LFM}
+  {$R *.lfm}
 {$ELSE}
   {$R *.DFM}
 {$ENDIF}
@@ -59,6 +63,13 @@ begin
   finally
     fmAbout.Free;
   end;
+end;
+
+{ TfmAboutGPL }
+
+procedure TfmAboutGPL.Label1Click(Sender: TObject);
+begin
+
 end;
 
 end.

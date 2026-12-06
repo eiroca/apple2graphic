@@ -1,33 +1,43 @@
 object fmAboutGPL: TfmAboutGPL
   Left = 352
-  Height = 261
+  Height = 259
   Top = 198
-  Width = 426
+  Width = 498
   BorderStyle = bsDialog
   Caption = 'About'
-  ClientHeight = 261
-  ClientWidth = 426
+  ClientHeight = 259
+  ClientWidth = 498
   Color = clBtnFace
   Position = poMainFormCenter
-  LCLVersion = '1.8.4.0'
+  LCLVersion = '4.8.0.0'
   object Label1: TLabel
-    Left = 5
-    Height = 216
-    Top = 5
-    Width = 416
+    AnchorSideLeft.Control = Owner
+    AnchorSideTop.Control = Owner
+    AnchorSideRight.Control = Owner
+    AnchorSideRight.Side = asrBottom
+    AnchorSideBottom.Control = BitBtn1
+    Left = 0
+    Height = 224
+    Top = 0
+    Width = 498
     Alignment = taCenter
+    Anchors = [akTop, akLeft, akRight, akBottom]
     AutoSize = False
-    Caption = 'Copyright (C) 1996-2019 eIrOcA Enrico Croce && Simona Burzio'#13#10#13#10'This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.'#13#10#13#10'This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.'#13#10#13#10'You should have received a copy of the GNU General Public License along with this program.  If not, see <http://www.gnu.org/licenses/>.'
+    Caption = 'Copyright (C) 1996-2026 eIrOcA Enrico Croce && Simona Burzio'#13#10#13#10'This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.'#13#10#13#10'This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.'#13#10#13#10'You should have received a copy of the GNU General Public License along with this program.  If not, see <http://www.gnu.org/licenses/>.'
     Color = clBtnFace
     ParentColor = False
     Transparent = False
     WordWrap = True
+    OnClick = Label1Click
   end
   object BitBtn1: TBitBtn
-    Left = 184
-    Height = 25
+    AnchorSideBottom.Control = Owner
+    AnchorSideBottom.Side = asrBottom
+    Left = 216
+    Height = 35
     Top = 224
     Width = 70
+    Anchors = [akTop, akLeft, akBottom]
     Default = True
     DefaultCaption = True
     Kind = bkOK
