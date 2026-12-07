@@ -88,7 +88,7 @@ implementation
 uses
   FAboutGPL;
 
-{$R *.lfm}
+  {$R *.lfm}
 
 procedure TfmMain.FormCreate(Sender: TObject);
 begin

@@ -219,12 +219,12 @@ begin
 end;
 
 const
-  BUFFER_SIZE = 32 *1024;
+  BUFFER_SIZE = 32 * 1024;
 
 function TAppleGraphicHelper.LoadSprites(Path: string; merge: boolean): integer;
 var
   fin: Text;
-  buf: array[0..BUFFER_SIZE-1] of byte;
+  buf: array[0..BUFFER_SIZE - 1] of byte;
   flg: boolean;
   Widht, Height: word;
   Order: word;

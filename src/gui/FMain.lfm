@@ -7,10 +7,10 @@ object fmMain: TfmMain
   ClientHeight = 400
   ClientWidth = 560
   Menu = mMain
+  Position = poDesktopCenter
+  LCLVersion = '4.8.0.0'
   OnCreate = FormCreate
   OnDestroy = FormDestroy
-  Position = poDesktopCenter
-  LCLVersion = '1.8.4.0'
   object iImg: TImage
     Left = 0
     Height = 400
@@ -20,8 +20,8 @@ object fmMain: TfmMain
     AutoSize = True
   end
   object mMain: TMainMenu
-    left = 48
-    top = 24
+    Left = 48
+    Top = 24
     object File1: TMenuItem
       Caption = '&File'
       object miSave: TMenuItem
@@ -118,11 +118,11 @@ object fmMain: TfmMain
     DefaultExt = '.png'
     Filter = 'PNG|*.png|Bitmap|*.bmp'
     Options = [ofOverwritePrompt, ofEnableSizing, ofViewDetail]
-    left = 128
-    top = 24
+    Left = 128
+    Top = 24
   end
   object dlOpen: TOpenDialog
-    left = 200
-    top = 24
+    Left = 200
+    Top = 24
   end
 end

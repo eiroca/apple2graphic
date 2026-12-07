@@ -19,23 +19,21 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 *)
 unit FAboutGPL;
 
-{$IFDEF FPC}
-  {$MODE DELPHI}{$H+}
-{$ENDIF}
+{$MODE DELPHI}{$H+}
 
 interface
 
 uses
-  SysUtils, Classes,  Forms, Controls, StdCtrls, Buttons;
+  SysUtils, Classes, Forms, Controls, StdCtrls, Buttons;
 
 type
 
   { TfmAboutGPL }
 
   TfmAboutGPL = class(TForm)
-    BitBtn1: TBitBtn;
+    btOk: TBitBtn;
     Label1: TLabel;
-    procedure Label1Click(Sender: TObject);
+    procedure btOkClick(Sender: TObject);
   private
     { Private declarations }
   public
@@ -46,19 +44,15 @@ procedure AboutGPL(me: string);
 
 implementation
 
-{$IFDEF FPC}
-  {$R *.lfm}
-{$ELSE}
-  {$R *.DFM}
-{$ENDIF}
+{$R *.lfm}
 
 procedure AboutGPL(me: string);
 var
   fmAbout: TfmAboutGPL;
 begin
-  fmAbout:= TfmAboutGPL.Create(nil);
+  fmAbout := TfmAboutGPL.Create(nil);
   try
-    fmAbout.Caption:= 'About - ' + me;
+    fmAbout.Caption := 'About - ' + me;
     fmAbout.ShowModal;
   finally
     fmAbout.Free;
@@ -67,9 +61,9 @@ end;
 
 { TfmAboutGPL }
 
-procedure TfmAboutGPL.Label1Click(Sender: TObject);
+procedure TfmAboutGPL.btOkClick(Sender: TObject);
 begin
-
+  Close;
 end;
 
 end.

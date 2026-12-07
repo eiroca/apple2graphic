@@ -1,11 +1,12 @@
 object fmAboutGPL: TfmAboutGPL
   Left = 352
-  Height = 259
+  Height = 268
   Top = 198
   Width = 498
+  BorderIcons = [biSystemMenu]
   BorderStyle = bsDialog
   Caption = 'About'
-  ClientHeight = 259
+  ClientHeight = 268
   ClientWidth = 498
   Color = clBtnFace
   Position = poMainFormCenter
@@ -15,9 +16,9 @@ object fmAboutGPL: TfmAboutGPL
     AnchorSideTop.Control = Owner
     AnchorSideRight.Control = Owner
     AnchorSideRight.Side = asrBottom
-    AnchorSideBottom.Control = BitBtn1
+    AnchorSideBottom.Control = btOk
     Left = 0
-    Height = 224
+    Height = 232
     Top = 0
     Width = 498
     Alignment = taCenter
@@ -28,14 +29,13 @@ object fmAboutGPL: TfmAboutGPL
     ParentColor = False
     Transparent = False
     WordWrap = True
-    OnClick = Label1Click
   end
-  object BitBtn1: TBitBtn
+  object btOk: TBitBtn
     AnchorSideBottom.Control = Owner
     AnchorSideBottom.Side = asrBottom
     Left = 216
-    Height = 35
-    Top = 224
+    Height = 36
+    Top = 232
     Width = 70
     Anchors = [akTop, akLeft, akBottom]
     Default = True
@@ -43,5 +43,6 @@ object fmAboutGPL: TfmAboutGPL
     Kind = bkOK
     ModalResult = 1
     TabOrder = 0
+    OnClick = btOkClick
   end
 end
