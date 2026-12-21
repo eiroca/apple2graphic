@@ -197,12 +197,12 @@
   <CompilerOptions>
     <Version Value="11"/>
     <Target>
-      <Filename Value="$Env(BUILD_PATH)Apple2Graphic/$(BuildMode)/Apple2Graphic"/>
+      <Filename Value="$Env(BUILD_PATH)$NameOnly($(ProjFile))/$(BuildMode)/$NameOnly($(ProjFile))"/>
     </Target>
     <SearchPaths>
       <IncludeFiles Value="gui;lib;ext;$(ProjOutDir)"/>
       <OtherUnitFiles Value="gui;ext;Ci;lib"/>
-      <UnitOutputDirectory Value="$Env(BUILD_PATH)Apple2Graphic/$(BuildMode)/units-$(TargetCPU)-$(TargetOS)"/>
+      <UnitOutputDirectory Value="$Env(BUILD_PATH)$NameOnly($(ProjFile))/$(BuildMode)/units-$(TargetCPU)-$(TargetOS)"/>
     </SearchPaths>
     <Parsing>
       <SyntaxOptions>
