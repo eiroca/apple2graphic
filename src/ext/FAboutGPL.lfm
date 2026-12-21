@@ -1,12 +1,12 @@
 object fmAboutGPL: TfmAboutGPL
   Left = 352
-  Height = 268
+  Height = 271
   Top = 198
   Width = 498
-  BorderIcons = [biSystemMenu]
+  AutoSize = True
   BorderStyle = bsDialog
   Caption = 'About'
-  ClientHeight = 268
+  ClientHeight = 271
   ClientWidth = 498
   Color = clBtnFace
   Position = poMainFormCenter
@@ -16,33 +16,40 @@ object fmAboutGPL: TfmAboutGPL
     AnchorSideTop.Control = Owner
     AnchorSideRight.Control = Owner
     AnchorSideRight.Side = asrBottom
-    AnchorSideBottom.Control = btOk
-    Left = 0
-    Height = 232
-    Top = 0
-    Width = 498
+    AnchorSideBottom.Control = BitBtn1
+    Left = 8
+    Height = 209
+    Top = 8
+    Width = 482
     Alignment = taCenter
-    Anchors = [akTop, akLeft, akRight, akBottom]
-    AutoSize = False
+    Anchors = [akTop, akLeft, akRight]
+    BorderSpacing.Left = 8
+    BorderSpacing.Top = 8
+    BorderSpacing.Right = 8
     Caption = 'Copyright (C) 1996-2026 eIrOcA Enrico Croce && Simona Burzio'#13#10#13#10'This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.'#13#10#13#10'This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.'#13#10#13#10'You should have received a copy of the GNU General Public License along with this program.  If not, see <http://www.gnu.org/licenses/>.'
     Color = clBtnFace
     ParentColor = False
     Transparent = False
     WordWrap = True
   end
-  object btOk: TBitBtn
+  object BitBtn1: TBitBtn
+    AnchorSideTop.Control = Label1
+    AnchorSideTop.Side = asrBottom
     AnchorSideBottom.Control = Owner
     AnchorSideBottom.Side = asrBottom
-    Left = 216
-    Height = 36
-    Top = 232
-    Width = 70
-    Anchors = [akTop, akLeft, akBottom]
+    Left = 221
+    Height = 38
+    Top = 225
+    Width = 61
+    Anchors = [akTop, akBottom]
+    AutoSize = True
+    BorderSpacing.Top = 8
+    BorderSpacing.Bottom = 8
     Default = True
     DefaultCaption = True
     Kind = bkOK
     ModalResult = 1
     TabOrder = 0
-    OnClick = btOkClick
+    OnClick = BitBtn1Click
   end
 end

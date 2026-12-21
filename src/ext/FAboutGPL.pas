@@ -1,5 +1,5 @@
 (* GPL > 3.0
-Copyright (C) 1996-2019 eIrOcA Enrico Croce & Simona Burzio
+Copyright (C) 1996-2026 eIrOcA Enrico Croce & Simona Burzio
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -31,9 +31,9 @@ type
   { TfmAboutGPL }
 
   TfmAboutGPL = class(TForm)
-    btOk: TBitBtn;
+    BitBtn1: TBitBtn;
     Label1: TLabel;
-    procedure btOkClick(Sender: TObject);
+    procedure BitBtn1Click(Sender: TObject);
   private
     { Private declarations }
   public
@@ -61,7 +61,7 @@ end;
 
 { TfmAboutGPL }
 
-procedure TfmAboutGPL.btOkClick(Sender: TObject);
+procedure TfmAboutGPL.BitBtn1Click(Sender: TObject);
 begin
   Close;
 end;
